@@ -8149,6 +8149,17 @@
 		(layer "Edge.Cuts")
 		(uuid "4415008d-f51c-43cc-81c2-c5a10e37bf1d")
 	)
+	(gr_circle
+		(center 173.45 79.5)
+		(end 183 79.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "dcee6b3a-a94a-4208-b8c0-308059c08fb0")
+	)
 	(segment
 		(start 140.1 83.248529)
 		(end 140.1 81.751471)
