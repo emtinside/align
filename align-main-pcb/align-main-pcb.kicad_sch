@@ -4754,194 +4754,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Regulator_Linear:TPS7A20xxxDQN"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at -3.81 6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "TPS7A20xxxDQN"
-				(at 6.35 6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Package_SON:Texas_X2SON-4_1x1mm_P0.65mm"
-				(at 0 8.89 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps7a20.pdf"
-				(at 0 12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "300 mA Low Dropout Voltage Regulator, Fixed Output, 1.6..6.0Vin, Low-Noise (7μV RMS), 6.5μA IQ LDO, X2SON-5"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "Single Output LDO Texas-Instruments"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "*X2SON*1x1mm*P0.65mm*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "TPS7A20xxxDQN_0_1"
-				(rectangle
-					(start -5.08 5.08)
-					(end 5.08 -5.08)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin power_out line
-					(at 7.62 2.54 180)
-					(length 2.54)
-					(name "OUT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 -7.62 90)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -7.62 0 0)
-					(length 2.54)
-					(name "EN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -7.62 2.54 0)
-					(length 2.54)
-					(name "IN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "TPS7A20xxxDQN_1_1"
-				(pin passive line
-					(at 2.54 -7.62 90)
-					(length 2.54)
-					(name "Pad"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "TPD1E10B06DPYR:TPD1E10B06DPYR"
 			(pin_names
 				(offset 1.016)
@@ -9298,95 +9110,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Regulator_Linear:TPS7A20xxxDQN")
-		(at 4870.45 3888.74 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "42a29ff1-01bd-4817-85d3-730012ff7047")
-		(property "Reference" "U4"
-			(at 4870.45 3878.58 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TPS7A20xxxDQN"
-			(at 4870.45 3881.12 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_SON:Texas_X2SON-4_1x1mm_P0.65mm"
-			(at 4870.45 3879.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps7a20.pdf"
-			(at 4870.45 3876.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "300 mA Low Dropout Voltage Regulator, Fixed Output, 1.6..6.0Vin, Low-Noise (7μV RMS), 6.5μA IQ LDO, X2SON-5"
-			(at 4870.45 3888.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "be5b2928-a5ac-4e63-a4c2-33e5ce5fc40d")
-		)
-		(pin "3"
-			(uuid "2de94725-5f6c-4837-8ea0-16c9ebbb2323")
-		)
-		(pin "4"
-			(uuid "a9ffadb5-d68a-4564-8350-7c0552d3d793")
-		)
-		(pin "5"
-			(uuid "7a47894e-dd0c-4124-b4e5-ee3f5f82ec4b")
-		)
-		(pin "1"
-			(uuid "691e612c-4d51-43cc-90f5-642fb1c4ec39")
-		)
-		(instances
-			(project "align-main-pcb"
-				(path "/94b5bd8f-1455-407e-8e51-f5349de4fecb"
-					(reference "U4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 92.71 175.26 0)
 		(unit 1)
@@ -12415,7 +12138,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c42fa22f-384d-4eb4-9604-e7119e1d3108")
-		(property "Reference" "LRA"
+		(property "Reference" "LRA1"
 			(at 271.78 148.5899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12479,7 +12202,7 @@
 		(instances
 			(project "align-main-pcb"
 				(path "/94b5bd8f-1455-407e-8e51-f5349de4fecb"
-					(reference "LRA")
+					(reference "LRA1")
 					(unit 1)
 				)
 			)
@@ -13015,7 +12738,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 95.25 58.928 90)
 			(hide yes)
 			(show_name no)
@@ -13233,7 +12956,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f4e1abe6-ebc6-4eeb-a7ff-23c8d2c4d752")
-		(property "Reference" "RAIL"
+		(property "Reference" "RAIL1"
 			(at 170.815 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13298,7 +13021,7 @@
 		(instances
 			(project "align-main-pcb"
 				(path "/94b5bd8f-1455-407e-8e51-f5349de4fecb"
-					(reference "RAIL")
+					(reference "RAIL1")
 					(unit 1)
 				)
 			)
@@ -13316,7 +13039,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f9845a6c-5ebe-4726-a131-f19d6ec3b565")
-		(property "Reference" "BATT"
+		(property "Reference" "BATT1"
 			(at 33.02 24.1299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13380,7 +13103,7 @@
 		(instances
 			(project "align-main-pcb"
 				(path "/94b5bd8f-1455-407e-8e51-f5349de4fecb"
-					(reference "BATT")
+					(reference "BATT1")
 					(unit 1)
 				)
 			)
