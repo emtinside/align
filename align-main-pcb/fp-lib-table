@@ -2,4 +2,5 @@
 	(version 7)
 	(lib (name "NINA-B306-00B-00") (type "KiCad") (uri "C:/Users/kathe/OneDrive - purdue.edu/Kicad Footprints/NINA-B306-00B-00.pretty") (options "") (descr ""))
 	(lib (name "BMI270") (type "KiCad") (uri "C:/Users/kathe/OneDrive - purdue.edu/Kicad Footprints/BMI270.pretty") (options "") (descr ""))
+	(lib (name "TPD1E10B06DPYR") (type "KiCad") (uri "C:/Users/kathe/OneDrive - purdue.edu/Kicad Footprints/TPD1E10B06DPYR.pretty") (options "") (descr ""))
 )
