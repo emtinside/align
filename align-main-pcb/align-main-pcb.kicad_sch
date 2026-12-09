@@ -5842,6 +5842,12 @@
 		(uuid "28092698-5246-4778-b509-8007801d8545")
 	)
 	(junction
+		(at 210.82 153.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "38b9a445-1844-4a00-8505-cb1c6d0cd9e2")
+	)
+	(junction
 		(at 105.41 189.23)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5956,6 +5962,12 @@
 		(uuid "b553da9e-1087-45b0-90e7-17b6215960a2")
 	)
 	(junction
+		(at 210.82 151.13)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d35260b3-13ed-4266-9e11-0ab8bad9ad38")
+	)
+	(junction
 		(at 240.03 116.84)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6068,10 +6080,6 @@
 		(uuid "8a18e45e-090b-4eb1-8a75-b023329eb65e")
 	)
 	(no_connect
-		(at 205.74 148.59)
-		(uuid "8dc46916-4bdf-47af-85b2-1d74099be1a6")
-	)
-	(no_connect
 		(at 205.74 113.03)
 		(uuid "92fc6d6f-9cb6-46f8-9d37-b061dc293c92")
 	)
@@ -6126,10 +6134,6 @@
 	(no_connect
 		(at 251.46 35.56)
 		(uuid "eb40d0cf-8a4b-4552-b3a6-9e040f373c4d")
-	)
-	(no_connect
-		(at 205.74 151.13)
-		(uuid "ed33f87b-74dd-422d-a606-fbd5bd2a27d1")
 	)
 	(no_connect
 		(at 205.74 140.97)
@@ -6441,6 +6445,16 @@
 	)
 	(wire
 		(pts
+			(xy 205.74 151.13) (xy 210.82 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3eb20897-7071-4619-9698-a62115514f46")
+	)
+	(wire
+		(pts
 			(xy 53.34 100.33) (xy 53.34 101.6)
 		)
 		(stroke
@@ -6528,6 +6542,16 @@
 			(type default)
 		)
 		(uuid "4a1817d4-7739-4658-b30f-c29db8c33df9")
+	)
+	(wire
+		(pts
+			(xy 210.82 148.59) (xy 210.82 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4aed4beb-05f2-4d81-a255-26a252e8c89d")
 	)
 	(wire
 		(pts
@@ -6798,6 +6822,16 @@
 			(type default)
 		)
 		(uuid "78ee7794-79af-4bcb-9dc3-24f518401c67")
+	)
+	(wire
+		(pts
+			(xy 205.74 148.59) (xy 210.82 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7be551ea-a703-44c1-a754-56bd500bc5ae")
 	)
 	(wire
 		(pts
@@ -7108,6 +7142,16 @@
 			(type default)
 		)
 		(uuid "cb9cc0c6-2504-4580-92dd-24dfa201560a")
+	)
+	(wire
+		(pts
+			(xy 210.82 151.13) (xy 210.82 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d127fe3b-a4b3-41b3-a7ec-2d9b7fa784ab")
 	)
 	(wire
 		(pts
@@ -8492,7 +8536,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 55.88 149.098 90)
 			(hide yes)
 			(show_name no)
@@ -13084,7 +13128,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 60.96 146.558 90)
 			(hide yes)
 			(show_name no)
