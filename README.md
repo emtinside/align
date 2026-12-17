@@ -1,5 +1,14 @@
-# Align: An Earable for Posture Detection
-We are designing an earable device that can track the user's neck posture throughout the day. It will be able to 
-alert the user when their posture is detected to be abnormal, and can use an iOS app to learn how to correct it.
+# Align: An Earable for Neck Strain
+
+## Made By
+--> Rika Chang / Posture Algorithm
+--> Maria Kufahl / Bluetooth and iOS
+--> Katherine Li / PCB and Modelling
+--> Emily Tumacder / Schematic Design
+
+We are designing an earable device that can track the user's neck posture throughout the day. Our device will continually measure a user's
+neck position/angle via an accelerometer and gyroscope, process that data, send feedback to our iOS application, and alert the user on upon
+identified strain events.
 
 ## Version Logs
+1.0 (12/16/2026) Initial design review conducted
