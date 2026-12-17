@@ -2,8 +2,11 @@
 
 ## Made By
 --> Rika Chang / Posture Algorithm
+
 --> Maria Kufahl / Bluetooth and iOS
+
 --> Katherine Li / PCB and Modelling
+
 --> Emily Tumacder / Schematic Design
 
 We are designing an earable device that can track the user's neck posture throughout the day. Our device will continually measure a user's
